@@ -1,0 +1,52 @@
+# 定額存股「存股筆記」：交易日早上自動發佈每日存股快報（前一交易日收盤＋未來 7 天除權息），週六發佈一篇使用案例。
+# 文字由官方公開資料套用固定句型產生（scripts/build-aistock-articles.py），查不到的數字不寫、不推估。
+name: AIStock articles
+
+on:
+  schedule:
+    - cron: '40 0 * * 1-5'   # 台灣時間週一至週五 08:40：每日存股快報
+    - cron: '10 1 * * 6'     # 台灣時間週六 09:10：使用案例
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: 'daily 或 case'
+        required: false
+        default: 'daily'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aistock-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow and CJK fonts
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+      - name: Build
+        run: |
+          if [ "${{ github.event.schedule }}" = "10 1 * * 6" ] || [ "${{ inputs.kind }}" = "case" ]; then
+            python3 scripts/build-aistock-articles.py --case
+          else
+            python3 scripts/build-aistock-articles.py --daily
+          fi
+      - name: Commit if changed
+        run: |
+          git add AIStock/articles
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "存股筆記自動發佈 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
