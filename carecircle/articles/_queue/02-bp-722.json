@@ -1,0 +1,22 @@
+{
+ "slug": "bp-722",
+ "type": "照顧小知識",
+ "title": "在家幫爸媽量血壓，記住「722」原則",
+ "desc": "台灣高血壓學會推廣的居家量血壓 722 原則：連續 7 天、早晚各量、每次量 2 遍。",
+ "og_lines": [
+  "連續 7 天・早晚各 1 次・每次 2 遍",
+  "台灣高血壓學會推廣"
+ ],
+ "shot": "01-today.jpg",
+ "body": "<p>在診間量的血壓，常常因為緊張而偏高；在家固定時間量，更能看出真實的狀況。台灣高血壓學會推廣居家量血壓的「722」原則：</p>\n<div class=\"box\"><p><strong>7</strong>：連續量 7 天<br><strong>2</strong>：早上、晚上各量一次<br><strong>2</strong>：每次量兩遍，取平均</p></div>\n<h2>什麼時候量</h2>\n<ul><li><strong>早上</strong>：起床後 1 小時內、上完廁所、吃藥和早餐之前。</li><li><strong>晚上</strong>：睡前 1 小時內。</li></ul>\n<h2>怎麼量比較準</h2>\n<ul><li>量之前先坐著休息幾分鐘，背靠椅背、雙腳平放。</li><li>手臂放在桌上，壓脈帶和心臟同高。</li><li>量的時候不說話、不滑手機。</li></ul>\n<h2>記下來，回診時給醫師看</h2>\n<p>兄弟姊妹輪流量，數字最容易散落各處。在孝親合作的「今日」按「更新量測」，誰量的都記在同一份紀錄裡，也能一鍵整理成文字，回診時傳給醫師參考。</p><figure><img src=\"img/app/01-today.jpg\" alt=\"今日：最近一次的血壓、血糖與參考值\" loading=\"lazy\"><figcaption>今日：最近一次的血壓、血糖與參考值</figcaption></figure>\n<p>App 會在收縮壓 ≥ 140 或舒張壓 ≥ 90 mmHg 時標示「高於參考值」，提醒家人留意。這只是參考值，每位長輩的目標血壓請依醫師指示。</p>",
+ "sources": [
+  [
+   "台灣高血壓學會",
+   "https://www.ths.org.tw/"
+  ],
+  [
+   "世界衛生組織：高血壓（Hypertension）",
+   "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  ]
+ ]
+}

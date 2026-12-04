@@ -1,0 +1,43 @@
+# 孝親合作「照顧筆記」：每天從 carecircle/articles/_queue/ 發佈一篇圖文文章（同一天只發一篇）。
+# 文章由 Claude 預先寫好放進佇列；健康資訊附官方來源，使用情境標明為虛構示範。
+name: CareCircle articles
+
+on:
+  schedule:
+    - cron: '30 0 * * *'   # 台灣時間 08:30
+    - cron: '30 3 * * *'   # 11:30 補跑（GitHub 排程常延遲或漏跑，當天已發過就不會重發）
+    - cron: '30 7 * * *'   # 15:30 再補一次
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carecircle-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow and CJK fonts
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+      - name: Build
+        run: python3 scripts/build-carecircle-articles.py
+      - name: Commit if changed
+        run: |
+          git add carecircle/articles
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "照顧筆記自動發佈 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
