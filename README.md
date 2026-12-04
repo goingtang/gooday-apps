@@ -17,6 +17,8 @@ GitHub Pages 網站：https://goingtang.github.io/gooday-apps/
 | `bucketguard/index.html` | BucketGuard 存錢桶管家支援頁 |
 | `bucketguard/privacy.html`、`privacy-en.html` | BucketGuard 隱私權政策（商店上架使用） |
 | `bucketguard/terms.html` | BucketGuard 使用條款 |
+| `bucket/index.html` | BucketGuard 宣傳頁（「最新文章」區塊在 `<!-- bucket-articles:start/end -->` 標記之間，由腳本自動更新；重新上傳宣傳頁後，下次發佈會自動補回） |
+| `bucket/articles/` | BucketGuard「存錢筆記」：每天 12:10 從 `_queue/` 發佈一篇圖文文章（情境示範、功能教學、理財觀念），由 `.github/workflows/bucket-articles.yml` 執行 `scripts/build-bucket-articles.py`；佇列用完要請 Claude 補寫 |
 | `AIStock/index.html` | 定額存股宣傳頁（App Store 與網頁版下載連結） |
 | `AIStock/og-image.png` | 定額存股分享預覽圖 |
 | `AIStock/articles/` | 定額存股「存股筆記」：每日存股快報（交易日 08:40 自動發佈）與使用案例（週六自動發佈，佇列在 `_queue/`），由 `.github/workflows/aistock-articles.yml` 執行 `scripts/build-aistock-articles.py` |

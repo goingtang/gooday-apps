@@ -1,0 +1,52 @@
+# BucketGuard「存錢筆記」：每天台灣時間 12:10 從 bucket/articles/_queue/ 發佈一篇圖文文章，
+# 並更新宣傳頁 bucket/index.html 的「最新文章」區塊。佇列空了就略過，不會發空白文章。
+name: BucketGuard articles
+
+on:
+  schedule:
+    - cron: '10 4 * * *'   # 台灣時間每天 12:10
+    - cron: '10 8 * * *'   # 16:10 補跑（GitHub 排程偶爾延遲或漏跑；當天已發過就不會重發）
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '同一天已發佈過也再發一篇（yes／no）'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bucket-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow and CJK fonts
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+      - name: Build
+        run: |
+          if [ "${{ inputs.force }}" = "yes" ]; then
+            python3 scripts/build-bucket-articles.py --publish --force
+          else
+            python3 scripts/build-bucket-articles.py --publish
+          fi
+      - name: Commit if changed
+        run: |
+          git add -A bucket/articles bucket/index.html
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "BucketGuard 存錢筆記自動發佈 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
