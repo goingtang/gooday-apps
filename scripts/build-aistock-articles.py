@@ -338,7 +338,7 @@ def rebuild(posts):
 <p class="note"><a href="feed.xml">RSS 訂閱</a></p><ul class="list">{items or '<li>文章準備中。</li>'}</ul>{CTA}<p class="disc">{DISCLAIMER}</p>"""
     with open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8') as fh:
         fh.write(page('存股筆記', '定額存股的每日除權息行事曆、填息追蹤與使用案例。資料來源：證交所、櫃買中心。', SITE, SITE + (posts[0]['img'] if posts else ''), body, 'website'))
-    now = datetime.now(TPE).strftime('%a, %d %b %Y %H:%M:%S +0800')
+    now = datetime.fromisoformat(posts[0]['date']).strftime('%a, %d %b %Y 18:00:00 +0800') if posts else ''  # 用最新文章日期，沒有新文章就不產生變更
     rss = ''.join(f"<item><title>{esc(p['title'])}</title><link>{SITE}{p['file']}</link><guid>{SITE}{p['file']}</guid><pubDate>{datetime.fromisoformat(p['date']).strftime('%a, %d %b %Y 18:00:00 +0800')}</pubDate><description>{esc(p['desc'])}</description></item>" for p in posts[:40])
     with open(os.path.join(ROOT, 'feed.xml'), 'w', encoding='utf-8') as fh:
         fh.write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>定額存股 存股筆記</title><link>{SITE}</link><description>每日除權息行事曆、填息追蹤與使用案例</description><language>zh-TW</language><lastBuildDate>{now}</lastBuildDate>{rss}</channel></rss>')
