@@ -16,5 +16,14 @@
   "date": "2026-12-04",
   "type": "功能教學",
   "img": "img/first-bucket-in-3-minutes.png"
+ },
+ {
+  "slug": "account-balance-illusion",
+  "file": "account-balance-illusion.html",
+  "title": "為什麼戶頭有錢，月底還是不夠用？談「帳戶餘額幻覺」",
+  "desc": "銀行餘額是一個總數，看不出哪些錢已經有去處。把未來的大額支出先標記出來，才看得到真正能花的錢。",
+  "date": "2026-12-04",
+  "type": "理財觀念",
+  "img": "img/account-balance-illusion.png"
  }
 ]
