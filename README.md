@@ -13,6 +13,7 @@ GitHub Pages 網站：https://goingtang.github.io/gooday-apps/
 | `caresync/terms.html` | 孝親合作使用條款 |
 | `medbuddy/index.html` | 藥伴宣傳頁（Claude Design 匯出；外層 head 補上分享標籤與 App Store 橫幅） |
 | `medbuddy/og-image.png` | 藥伴分享預覽圖（1200×630） |
+| `medbuddy/articles/` | 藥伴「照顧筆記」：每天 18:20 從 `_queue/` 發佈一篇圖文文章（用藥安全、照顧指南、使用教學、情境示範），由 `.github/workflows/medbuddy-articles.yml` 執行 `scripts/build-medbuddy-articles.py`；佇列由 Claude 排程每週日補 7 篇 |
 | `bucketguard/index.html` | BucketGuard 存錢桶管家支援頁 |
 | `bucketguard/privacy.html`、`privacy-en.html` | BucketGuard 隱私權政策（商店上架使用） |
 | `bucketguard/terms.html` | BucketGuard 使用條款 |

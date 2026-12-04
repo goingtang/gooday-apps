@@ -1,0 +1,51 @@
+# 藥伴「照顧筆記」：每天台灣時間 18:20 從 medbuddy/articles/_queue/ 發佈一篇圖文文章。
+# 佇列由 Claude 排程每週日補 7 篇；佇列空了就略過，不會發空白文章。
+name: Medbuddy articles
+
+on:
+  schedule:
+    - cron: '20 10 * * *'   # 台灣時間每天 18:20
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '同一天已發佈過也再發一篇（yes／no）'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: medbuddy-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow and CJK fonts
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+      - name: Build
+        run: |
+          if [ "${{ inputs.force }}" = "yes" ]; then
+            python3 scripts/build-medbuddy-articles.py --publish --force
+          else
+            python3 scripts/build-medbuddy-articles.py --publish
+          fi
+      - name: Commit if changed
+        run: |
+          git add -A medbuddy/articles
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "藥伴照顧筆記自動發佈 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
