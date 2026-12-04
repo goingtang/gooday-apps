@@ -7,5 +7,14 @@
   "date": "2026-12-04",
   "type": "情境示範",
   "img": "img/tax-bucket-before-may.png"
+ },
+ {
+  "slug": "first-bucket-in-3-minutes",
+  "file": "first-bucket-in-3-minutes.html",
+  "title": "第一次用 BucketGuard：3 分鐘建立第一個存錢桶",
+  "desc": "從安裝到建立第一個存錢桶的完整步驟：設定銀行存款、選範本、看懂每月建議金額。不用註冊，也不用連結銀行。",
+  "date": "2026-12-04",
+  "type": "功能教學",
+  "img": "img/first-bucket-in-3-minutes.png"
  }
 ]
