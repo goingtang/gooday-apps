@@ -16,6 +16,8 @@ GitHub Pages 網站：https://goingtang.github.io/gooday-apps/
 | `bucketguard/index.html` | BucketGuard 存錢桶管家支援頁 |
 | `bucketguard/privacy.html`、`privacy-en.html` | BucketGuard 隱私權政策（商店上架使用） |
 | `bucketguard/terms.html` | BucketGuard 使用條款 |
+| `AIStock/index.html` | 定額存股宣傳頁（App Store 與網頁版下載連結） |
+| `AIStock/og-image.png` | 定額存股分享預覽圖 |
 
 店家名冊每月 2 日由 `.github/workflows/tw-pets.yml` 自動更新（`scripts/build-tw-pets.py`）。下載失敗或筆數異常時不會覆蓋舊資料。
 
