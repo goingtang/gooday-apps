@@ -6,7 +6,7 @@
   img/{代稱}.png      分享預覽圖（1200×630）
   index.html         文章列表；posts.json 文章清單；feed.xml RSS
 
-佇列：medbuddy/articles/_queue/*.json，依檔名排序，每次發佈一篇（發佈後從佇列移除）。
+佇列：medbuddy/articles/_queue/NNNN-代稱.json（4 位數編號），依檔名排序，每次發佈一篇（發佈後從佇列移除）。
 每篇 JSON：{"slug","type","title","desc","og_lines":[...],"body":"<p>…</p>"}
   type 只能是：用藥安全、照顧指南、使用教學、情境示範
   body 可用 <figure><img src="img/app-*.jpg"></figure> 放 App 截圖（img/ 內已備好）
