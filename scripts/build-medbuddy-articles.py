@@ -182,7 +182,8 @@ def rebuild(posts):
     with open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8') as fh:
         fh.write(page('照顧筆記', '藥伴的照顧筆記：長輩用藥安全、家人照顧小方法、App 使用教學與情境示範，每天一篇。', SITE,
                       SITE + posts[0]['img'] if posts else LANDING + 'og-image.png', body, 'website'))
-    now = datetime.now(TPE).strftime('%a, %d %b %Y %H:%M:%S +0800')
+    # 用最新文章的日期當更新時間：沒有新文章時檔案不變，不會產生空提交
+    now = datetime.fromisoformat(posts[0]['date']).strftime('%a, %d %b %Y 18:20:00 +0800') if posts else 'Thu, 01 Jan 2026 00:00:00 +0800'
     rss = ''.join(f"<item><title>{esc(p['title'])}</title><link>{SITE}{p['file']}</link><guid>{SITE}{p['file']}</guid>"
                   f"<pubDate>{datetime.fromisoformat(p['date']).strftime('%a, %d %b %Y 18:20:00 +0800')}</pubDate><description>{esc(p['desc'])}</description></item>"
                   for p in posts[:40])
