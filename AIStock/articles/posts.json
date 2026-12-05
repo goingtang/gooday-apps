@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-etf-overlap",
+  "file": "case-etf-overlap.html",
+  "title": "同時存 0056、00878、00919，會不會重複押注同一批公司？",
+  "desc": "用投信投顧公會公布的前十大持股比對三檔高股息 ETF：哪些公司同時出現在三檔裡？定額存股的重疊透視鏡怎麼看。",
+  "date": "2026-12-05",
+  "type": "使用案例",
+  "img": "img/case-etf-overlap.png"
+ },
+ {
   "slug": "case-monthly-calendar",
   "file": "case-monthly-calendar.html",
   "title": "用三檔季配 ETF 排出「月月有息」：12 個月配息日曆怎麼看",
