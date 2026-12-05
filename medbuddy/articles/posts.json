@@ -1,5 +1,14 @@
 [
  {
+  "slug": "first-setup",
+  "file": "first-setup.html",
+  "title": "第一次用藥伴：家人 5 步驟設定，長輩只要按一個鍵",
+  "desc": "從安裝、輸入藥物到邀請長輩加入，一步一步帶你完成。長輩不需要註冊，也不用輸入任何資料。",
+  "date": "2026-12-06",
+  "type": "使用教學",
+  "img": "img/first-setup.png"
+ },
+ {
   "slug": "three-calls-a-day",
   "file": "three-calls-a-day.html",
   "title": "「媽，中午的藥吃了嗎？」不用再一天打三通電話",
