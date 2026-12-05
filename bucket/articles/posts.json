@@ -1,5 +1,14 @@
 [
  {
+  "slug": "trial-guard-walkthrough",
+  "file": "trial-guard-walkthrough.html",
+  "title": "試用防漏財完整教學：從記錄到確認退訂",
+  "desc": "「防漏財」分頁的每個區塊代表什麼、提醒什麼時候跳、退訂後怎麼記錄。一篇看懂免費試用的管理流程。",
+  "date": "2026-12-06",
+  "type": "功能教學",
+  "img": "img/trial-guard-walkthrough.png"
+ },
+ {
   "slug": "four-ai-trials-zero-charge",
   "file": "four-ai-trials-zero-charge.html",
   "title": "阿哲試用了 4 個 AI 工具，一筆都沒被扣到",
