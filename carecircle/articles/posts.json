@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-ledger",
+  "file": "app-ledger.html",
+  "title": "照顧費用誰先付、誰該轉？用「共同帳本」攤開來算",
+  "desc": "醫藥費、看護費、耗材記在同一本帳，自動算出誰該轉給誰，公基金餘額一目了然。",
+  "date": "2026-12-06",
+  "type": "App 技巧",
+  "img": "img/app-ledger.png"
+ },
+ {
   "slug": "bp-722",
   "file": "bp-722.html",
   "title": "在家幫爸媽量血壓，記住「722」原則",
