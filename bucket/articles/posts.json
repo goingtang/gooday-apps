@@ -1,5 +1,14 @@
 [
  {
+  "slug": "what-is-sinking-fund",
+  "file": "what-is-sinking-fund.html",
+  "title": "什麼是「分桶存錢」？跟緊急預備金差在哪裡",
+  "desc": "分桶存錢（sinking fund）是為已經知道會發生的支出提前準備；緊急預備金是為不知道會不會發生的事。兩者用途不同，不要混在一起。",
+  "date": "2026-12-07",
+  "type": "理財觀念",
+  "img": "img/what-is-sinking-fund.png"
+ },
+ {
   "slug": "trial-guard-walkthrough",
   "file": "trial-guard-walkthrough.html",
   "title": "試用防漏財完整教學：從記錄到確認退訂",
