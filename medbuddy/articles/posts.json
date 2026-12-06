@@ -1,5 +1,14 @@
 [
  {
+  "slug": "before-clinic-visit",
+  "file": "before-clinic-visit.html",
+  "title": "回診前準備清單：帶藥袋、記狀況、問清楚",
+  "desc": "陪爸媽回診前，花 10 分鐘準備，看診時更能把狀況說清楚。附上可以直接照著做的清單。",
+  "date": "2026-12-07",
+  "type": "用藥安全",
+  "img": "img/before-clinic-visit.png"
+ },
+ {
   "slug": "first-setup",
   "file": "first-setup.html",
   "title": "第一次用藥伴：家人 5 步驟設定，長輩只要按一個鍵",
