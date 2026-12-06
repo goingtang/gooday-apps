@@ -1,5 +1,14 @@
 [
  {
+  "slug": "fall-prevention",
+  "file": "fall-prevention.html",
+  "title": "長輩在家防跌：先看這 4 個地方",
+  "desc": "世界衛生組織指出，跌倒死亡約 7 成發生在 60 歲以上族群。從夜間動線、浴室、地面、起身習慣做起。",
+  "date": "2026-12-07",
+  "type": "照顧小知識",
+  "img": "img/fall-prevention.png"
+ },
+ {
   "slug": "app-ledger",
   "file": "app-ledger.html",
   "title": "照顧費用誰先付、誰該轉？用「共同帳本」攤開來算",
