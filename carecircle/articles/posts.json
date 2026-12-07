@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-remote-sister",
+  "file": "case-remote-sister.html",
+  "title": "住在外縣市的二姊，也能一起照顧媽媽",
+  "desc": "不住在附近，也能看照護日誌、按「收到」、分攤費用。照顧不只是「到場」才算。",
+  "date": "2026-12-08",
+  "type": "使用情境",
+  "img": "img/case-remote-sister.png"
+ },
+ {
   "slug": "fall-prevention",
   "file": "fall-prevention.html",
   "title": "長輩在家防跌：先看這 4 個地方",
