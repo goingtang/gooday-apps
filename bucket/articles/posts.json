@@ -1,5 +1,14 @@
 [
  {
+  "slug": "car-costs-in-one-bucket",
+  "file": "car-costs-in-one-bucket.html",
+  "title": "家豪的車：牌照稅、保險、保養，一個桶全部排好",
+  "desc": "養車的費用集中在每年春天。家豪把牌照稅、車險和定期保養合成一個存錢桶，提前幾個月開始存，不再讓 4 月變成最緊的一個月。",
+  "date": "2026-12-08",
+  "type": "情境示範",
+  "img": "img/car-costs-in-one-bucket.png"
+ },
+ {
   "slug": "what-is-sinking-fund",
   "file": "what-is-sinking-fund.html",
   "title": "什麼是「分桶存錢」？跟緊急預備金差在哪裡",
