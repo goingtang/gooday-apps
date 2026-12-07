@@ -53,7 +53,7 @@ jobs:
       - name: Post to Facebook page
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN2 }}
         run: |
           python3 scripts/post-bucket-fb.py
           git add -A bucket/articles/_fb_posted.json 2>/dev/null || true

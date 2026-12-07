@@ -3,7 +3,7 @@
 
 需要兩個環境變數（放在 GitHub repo secrets）：
   FB_PAGE_ID     粉絲專頁編號
-  FB_PAGE_TOKEN  粉絲專頁存取權杖（長期）
+  FB_PAGE_TOKEN  粉絲專頁存取權杖（長期；repo secret 名稱是 FB_PAGE_TOKEN2，FB_PAGE_TOKEN 是「定額存股」粉專的）
 沒設定就直接略過。每天最多發一則；發過的記在 bucket/articles/_fb_posted.json。
 """
 import datetime
