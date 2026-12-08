@@ -1,5 +1,14 @@
 [
  {
+  "slug": "payday-split-tutorial",
+  "file": "payday-split-tutorial.html",
+  "title": "發薪日分配：一鍵把薪水分進各個存錢桶",
+  "desc": "「發薪日」分頁怎麼用：薪資與上限滑桿、三色比例條、優先順序，以及按下分配之後會發生什麼事。",
+  "date": "2026-12-09",
+  "type": "功能教學",
+  "img": "img/payday-split-tutorial.png"
+ },
+ {
   "slug": "car-costs-in-one-bucket",
   "file": "car-costs-in-one-bucket.html",
   "title": "家豪的車：牌照稅、保險、保養，一個桶全部排好",

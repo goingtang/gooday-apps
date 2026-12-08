@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>發薪日分配：一鍵把薪水分進各個存錢桶｜BucketGuard 存錢筆記</title><meta name="description" content="「發薪日」分頁怎麼用：薪資與上限滑桿、三色比例條、優先順序，以及按下分配之後會發生什麼事。">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BucketGuard 存錢桶管家"><meta property="og:title" content="發薪日分配：一鍵把薪水分進各個存錢桶">
+<meta property="og:description" content="「發薪日」分頁怎麼用：薪資與上限滑桿、三色比例條、優先順序，以及按下分配之後會發生什麼事。"><meta property="og:url" content="https://goingtang.github.io/gooday-apps/bucket/articles/payday-split-tutorial.html"><meta property="og:image" content="https://goingtang.github.io/gooday-apps/bucket/articles/img/payday-split-tutorial.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image"><meta name="apple-itunes-app" content="app-id=6838331474">
+<link rel="icon" type="image/png" href="../../bucketguard/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="BucketGuard 存錢筆記" href="https://goingtang.github.io/gooday-apps/bucket/articles/feed.xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>:root{--bg:#f3f2f2;--surface:#fff;--text:#201e1d;--muted:#5f5a58;--accent:#0b6b4c;--mint:#e0f3ea;--line:#d7d3d3;--warn:#b8450a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:"Archivo","Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;font-size:18px;line-height:1.85;text-wrap:pretty}
+a{color:var(--accent);text-underline-offset:3px}.nav{display:flex;align-items:center;gap:clamp(10px,3vw,16px);padding:12px clamp(14px,5vw,48px);border-bottom:2px solid color-mix(in srgb,var(--text) 40%,transparent)}
+.nav{flex-wrap:nowrap}.nav a{color:inherit;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}.brand{font-weight:800;margin-right:auto;font-size:18px;gap:10px}
+.brand img{width:32px;height:32px;border-radius:7px}.btn{background:var(--accent);color:var(--bg)!important;font-weight:800;padding:0 16px}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:clamp(28px,5vw,40px);line-height:1.25;letter-spacing:-.01em;margin:8px 0 16px}h2{font-size:23px;line-height:1.35;margin:36px 0 8px}
+.meta{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}.tag{display:inline-block;background:var(--mint);color:var(--accent);font-size:14px;font-weight:800;padding:2px 10px;margin-right:8px}
+.tag.story{background:#fbe9df;color:var(--warn)}.note{font-size:15px;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);padding:16px 20px;margin:24px 0}.box.story{border-left:6px solid var(--warn)}.box.tip{border-left:6px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:16px;margin:16px 0;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--muted)}
+.scroll{overflow-x:auto}.cta{background:var(--accent);color:var(--bg);padding:24px;margin-top:40px}.cta a{color:var(--bg);font-weight:800}
+.disc{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:32px;padding-top:12px}
+figure{margin:24px 0;text-align:center}figure img{max-width:min(300px,80%);height:auto;border:1px solid var(--line);border-radius:24px;box-shadow:0 10px 28px rgba(11,107,76,.14)}
+figcaption{font-size:14px;color:var(--muted);margin-top:6px}ol li,ul li{margin:6px 0}
+ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:20px 0;border-bottom:1px solid var(--line)}ul.list a{font-size:21px;font-weight:800;color:var(--text);text-decoration:none}ul.list a:hover{color:var(--accent)}ul.list p{margin:4px 0 0;color:var(--muted);font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.filters a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-size:15px}
+@media (prefers-color-scheme:dark){:root{--bg:#161514;--surface:#211f1e;--text:#f1eeec;--muted:#b3acaa;--accent:#5fc79c;--mint:#1d3329;--line:#3a3634;--warn:#f0935c}.tag.story{background:#3a241a}}</style></head><body>
+<nav class="nav"><a class="brand" href="../"><img src="../../bucketguard/icon.png" alt="">BucketGuard</a><a href="./">存錢筆記</a><a class="btn" href="https://apps.apple.com/tw/app/bucketguard-%E5%AD%98%E9%8C%A2%E6%A1%B6%E7%AE%A1%E5%AE%B6/id6838331474">下載 App</a></nav>
+<main><p><span class="tag">功能教學</span><span class="meta">2026-12-09</span></p><h1>發薪日分配：一鍵把薪水分進各個存錢桶</h1><p>存錢桶多了之後，每個月要一個一個按「存入」有點麻煩。「發薪日」分頁就是把這件事變成一個按鈕。</p>
+<h2>畫面上的三樣東西</h2>
+<ul><li><strong>本月實領薪資</strong>：用滑桿調整，範圍是 30,000 到 150,000 元，每格 1,000。</li>
+<li><strong>存錢桶占薪資上限</strong>：這個月最多拿薪水的幾成去存，10% 到 80%。這是保護機制，避免一次撥太多，生活費不夠。</li>
+<li><strong>三色比例條</strong>：綠色是存錢桶、黃色是固定訂閱、藍色是剩下可以自由花的錢。</li></ul>
+<figure><img src="img/app-payday.jpg" alt="滑桿一動，下方的比例與金額會即時更新" width="300" loading="lazy"><figcaption>滑桿一動，下方的比例與金額會即時更新（畫面為示範資料）</figcaption></figure>
+<h2>撥款明細怎麼算</h2>
+<p>下方列出每個存錢桶這個月要撥多少，金額就是各桶的「每月建議」。App 會<strong>從上到下依序撥款</strong>，直到碰到你設的上限為止。</p>
+<p>如果上限不夠，排在後面的桶會顯示「受占比上限影響，缺多少」。這時有兩個選擇：把上限調高，或用右邊的上下箭頭，把比較急的桶移到前面。</p>
+<p>清單最下面還有兩行：「固定訂閱預留池」是你所有固定訂閱的月費合計，「無罪惡感自由零用金」是薪水扣掉存錢桶和訂閱之後剩下的數字。</p>
+<h2>按下「一鍵執行本月分配」</h2>
+<ul><li>各桶的已存金額會增加，首頁的可自由花用餘額會減少。</li>
+<li>紀錄裡多一筆「發薪日分配」，可以展開看每個桶撥了多少。</li>
+<li>5 秒內可以按「復原」，整筆退回。</li>
+<li>同一個月只能分配一次，下個月會自動恢復。</li></ul>
+<p>如果可自由花用的錢不夠，或某個帳戶的可用餘額不足，App 會擋下來並說明原因，不會讓數字變成負的。</p>
+<h2>設定發薪日提醒</h2>
+<p>在薪資數字下方可以設定「每月幾號發薪」。到了那天早上 9 點，手機會提醒你來分配。遇到沒有那一天的月份（例如 31 號），會自動改成當月最後一天。</p>
+<div class="box tip"><strong>記得先更新存款</strong><br>分配只是把戶頭裡的錢標上用途。薪水入帳後，先到「設定 → 銀行帳戶」把存款更新成最新數字，再來分配，數字才會對。</div><div class="cta"><strong>先存再花，每一筆都守得住。</strong><br>「BucketGuard 存錢桶管家」把大額支出分桶預留，算出真正能花的錢；試用到期前 24 小時提醒你取消。不用註冊、不連結銀行，資料只存在手機。<br>
+<a href="https://apps.apple.com/tw/app/bucketguard-%E5%AD%98%E9%8C%A2%E6%A1%B6%E7%AE%A1%E5%AE%B6/id6838331474">在 App Store 下載（iPhone）</a>　·　<a href="https://goingtang.github.io/gooday-apps/bucket/">看功能介紹</a></div><p class="note">分享：<a href="https://www.facebook.com/sharer/sharer.php?u=https://goingtang.github.io/gooday-apps/bucket/articles/payday-split-tutorial.html">Facebook</a>　<a href="https://social-plugins.line.me/lineit/share?url=https://goingtang.github.io/gooday-apps/bucket/articles/payday-split-tutorial.html">LINE</a>　<a href="https://www.threads.net/intent/post?text=https://goingtang.github.io/gooday-apps/bucket/articles/payday-split-tutorial.html">Threads</a></p><p class="disc">本文為一般資訊分享，不構成投資建議。BucketGuard 是記帳與提醒工具，不提供投資、稅務或法律建議，也不會代你轉帳或取消任何訂閱；稅務與扣款資訊請以主管機關及各服務官方公告為準。</p></main></body></html>
