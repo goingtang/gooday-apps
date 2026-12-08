@@ -1,5 +1,14 @@
 [
  {
+  "slug": "font-size-and-sound",
+  "file": "font-size-and-sound.html",
+  "title": "字太小、聲音太小？幫長輩調整字級與提醒音",
+  "desc": "藥伴的字級有五段可以選，也能切換深色模式、開關提醒音與震動。幫長輩調到看得清楚、聽得到的設定。",
+  "date": "2026-12-09",
+  "type": "使用教學",
+  "img": "img/font-size-and-sound.png"
+ },
+ {
   "slug": "not-in-the-mood",
   "file": "not-in-the-mood.html",
   "title": "長輩說「今天不想吃藥」時，家人可以怎麼回應",
