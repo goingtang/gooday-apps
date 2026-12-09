@@ -1,5 +1,14 @@
 [
  {
+  "slug": "subscriptions-by-year",
+  "file": "subscriptions-by-year.html",
+  "title": "訂閱要用「年」來看：月付 390 元，一年是多少？",
+  "desc": "月費看起來都不貴，是因為我們習慣用月來想。把每一筆訂閱乘以 12，再跟月薪比一比，感覺會很不一樣。",
+  "date": "2026-12-10",
+  "type": "理財觀念",
+  "img": "img/subscriptions-by-year.png"
+ },
+ {
   "slug": "payday-split-tutorial",
   "file": "payday-split-tutorial.html",
   "title": "發薪日分配：一鍵把薪水分進各個存錢桶",
