@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-meds",
+  "file": "app-meds.html",
+  "title": "用藥打卡：按餐次記錄，避免漏吃或重複給藥",
+  "desc": "早餐後、午餐後、晚餐後、睡前，吃了就打卡。換人照顧時，一看就知道今天的藥吃了沒。",
+  "date": "2026-12-10",
+  "type": "App 技巧",
+  "img": "img/app-meds.png"
+ },
+ {
   "slug": "caregiver-1966",
   "file": "caregiver-1966.html",
   "title": "照顧累了，可以打 1966：認識長照與喘息服務",
