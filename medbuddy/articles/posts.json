@@ -1,5 +1,14 @@
 [
  {
+  "slug": "siblings-share-care",
+  "file": "siblings-share-care.html",
+  "title": "兄弟姊妹分工照顧：一個人設定，大家一起看",
+  "desc": "哥哥負責陪爸爸回診、妹妹住得遠只能遠端關心。用藥伴邀請家人一起檢視，誰有空誰就去關心。",
+  "date": "2026-12-10",
+  "type": "情境示範",
+  "img": "img/siblings-share-care.png"
+ },
+ {
   "slug": "font-size-and-sound",
   "file": "font-size-and-sound.html",
   "title": "字太小、聲音太小？幫長輩調整字級與提醒音",
