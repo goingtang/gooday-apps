@@ -1,5 +1,14 @@
 [
  {
+  "slug": "clinic-checklist",
+  "file": "clinic-checklist.html",
+  "title": "陪爸媽回診前，準備這 5 樣東西",
+  "desc": "健保卡、藥袋、量測紀錄、想問的問題、下次回診日期。準備好，短短幾分鐘的門診更有效率。",
+  "date": "2026-12-11",
+  "type": "照顧小知識",
+  "img": "img/clinic-checklist.png"
+ },
+ {
   "slug": "app-meds",
   "file": "app-meds.html",
   "title": "用藥打卡：按餐次記錄，避免漏吃或重複給藥",
