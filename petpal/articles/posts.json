@@ -1,5 +1,14 @@
 [
  {
+  "slug": "expense-tracker-year-end",
+  "file": "2026-12-11-expense-tracker-year-end.html",
+  "title": "年底算一算：用「花費記帳」看懂毛孩一年花了多少",
+  "desc": "飼料、貓砂、看診、美容，毛孩的開銷零零碎碎，到年底常說不出總數。介紹 PetPal「花費記帳」怎麼分類記錄、設每月預算與分類預算、自動記固定支出，並匯出 CSV 整理。",
+  "date": "2026-12-11",
+  "type": "功能介紹",
+  "img": "img/2026-12-11-expense-tracker-year-end.png"
+ },
+ {
   "slug": "macadamia-nuts-dogs",
   "file": "2026-12-10-macadamia-nuts-dogs.html",
   "title": "年節堅果禮盒注意：夏威夷豆對狗狗有什麼影響？",
