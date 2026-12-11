@@ -1,5 +1,14 @@
 [
  {
+  "slug": "storing-medicine",
+  "file": "storing-medicine.html",
+  "title": "家裡的藥怎麼放？藥品保存的基本原則",
+  "desc": "藥放錯地方，可能影響品質，也容易拿錯。整理幾個一般家庭都做得到的保存原則。",
+  "date": "2026-12-11",
+  "type": "用藥安全",
+  "img": "img/storing-medicine.png"
+ },
+ {
   "slug": "siblings-share-care",
   "file": "siblings-share-care.html",
   "title": "兄弟姊妹分工照顧：一個人設定，大家一起看",
