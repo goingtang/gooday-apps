@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-weekly-report",
+  "file": "app-weekly-report.html",
+  "title": "照護週報：一週的照顧狀況，整理成一則訊息傳給全家",
+  "desc": "本週量測、值班、任務、日誌、支出自動彙整，一鍵分享到 LINE 家族群組。（完整版功能）",
+  "date": "2026-12-12",
+  "type": "App 技巧",
+  "img": "img/app-weekly-report.png"
+ },
+ {
   "slug": "clinic-checklist",
   "file": "clinic-checklist.html",
   "title": "陪爸媽回診前，準備這 5 樣東西",
