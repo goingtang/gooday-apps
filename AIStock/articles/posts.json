@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-nhi-supplementary",
+  "file": "case-nhi-supplementary.html",
+  "title": "單次股息超過 2 萬元會被扣二代健保？用實例算給你看",
+  "desc": "股利所得單次達 2 萬元，會扣 2.11% 補充保費。以 00919 在 2025 年 3 月的配息為例，看定額存股怎麼提醒你、算出實領。",
+  "date": "2026-12-12",
+  "type": "使用案例",
+  "img": "img/case-nhi-supplementary.png"
+ },
+ {
   "slug": "2026-12-11",
   "file": "2026-12-11.html",
   "title": "每日存股快報｜12/11 除權息行事曆與填息追蹤",
