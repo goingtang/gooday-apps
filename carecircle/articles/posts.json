@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-after-discharge",
+  "file": "case-after-discharge.html",
+  "title": "爸爸出院後的第一週，一家人怎麼分工",
+  "desc": "出院後事情一下子變多：換藥、復健、回診、採買。把工作拆成任務分給每個人，做完打勾。",
+  "date": "2026-12-13",
+  "type": "使用情境",
+  "img": "img/case-after-discharge.png"
+ },
+ {
   "slug": "app-weekly-report",
   "file": "app-weekly-report.html",
   "title": "照護週報：一週的照顧狀況，整理成一則訊息傳給全家",
