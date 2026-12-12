@@ -1,5 +1,14 @@
 [
  {
+  "slug": "pay-yourself-first",
+  "file": "pay-yourself-first.html",
+  "title": "先存再花：為什麼順序比金額重要",
+  "desc": "多數人是花剩了才存，結果常常沒有剩。把順序倒過來，在發薪當天先把要存的錢分出去，剩下的才是可以安心花的。",
+  "date": "2026-12-13",
+  "type": "理財觀念",
+  "img": "img/pay-yourself-first.png"
+ },
+ {
   "slug": "free-to-spend-explained",
   "file": "free-to-spend-explained.html",
   "title": "首頁那個大數字是什麼？「真實可自由花用餘額」的算法",
