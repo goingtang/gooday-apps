@@ -1,5 +1,14 @@
 [
  {
+  "slug": "autonomy-mode",
+  "file": "autonomy-mode.html",
+  "title": "尊重長輩的自主：自主模式與撤銷授權",
+  "desc": "有些長輩不想被家人「看著」吃藥。藥伴的自主模式只提醒、不回報，長輩也能隨時撤銷家人的授權。",
+  "date": "2026-12-12",
+  "type": "照顧指南",
+  "img": "img/autonomy-mode.png"
+ },
+ {
   "slug": "storing-medicine",
   "file": "storing-medicine.html",
   "title": "家裡的藥怎麼放？藥品保存的基本原則",
