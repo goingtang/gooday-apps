@@ -1,5 +1,14 @@
 [
  {
+  "slug": "notification-not-ringing",
+  "file": "notification-not-ringing.html",
+  "title": "吃藥時間手機沒響？三個檢查重點",
+  "desc": "提醒沒響，多半是通知權限、專注模式或音量設定的問題。照著檢查，幾分鐘就能排除。",
+  "date": "2026-12-13",
+  "type": "使用教學",
+  "img": "img/notification-not-ringing.png"
+ },
+ {
   "slug": "autonomy-mode",
   "file": "autonomy-mode.html",
   "title": "尊重長輩的自主：自主模式與撤銷授權",
