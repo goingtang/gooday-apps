@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-pharmacy",
+  "file": "app-pharmacy.html",
+  "title": "找附近藥局、記採買清單：照顧用品不再漏買",
+  "desc": "輸入地址或用「我的位置」找附近藥局，一鍵導航或撥打；尿布、電池、營養品記在採買清單，買了就打勾。",
+  "date": "2026-12-14",
+  "type": "App 技巧",
+  "img": "img/app-pharmacy.png"
+ },
+ {
   "slug": "case-after-discharge",
   "file": "case-after-discharge.html",
   "title": "爸爸出院後的第一週，一家人怎麼分工",
