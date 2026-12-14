@@ -1,5 +1,14 @@
 [
  {
+  "slug": "subscription-list-tutorial",
+  "file": "subscription-list-tutorial.html",
+  "title": "固定訂閱清單：月付／年化、重複類別與漲價提醒",
+  "desc": "「防漏財」分頁下半部的固定訂閱怎麼用：新增訂閱、切換年化視角、看懂重複類別與漲價標示，以及暫停功能。",
+  "date": "2026-12-15",
+  "type": "功能教學",
+  "img": "img/subscription-list-tutorial.png"
+ },
+ {
   "slug": "senior-cat-medical-bucket",
   "file": "senior-cat-medical-bucket.html",
   "title": "橘貓豆豆 12 歲了：為毛孩準備一筆醫療預備金",
