@@ -1,5 +1,14 @@
 [
  {
+  "slug": "dementia-vs-aging",
+  "file": "dementia-vs-aging.html",
+  "title": "爸媽常忘東忘西，是老化還是失智？先認識兩者的差別",
+  "desc": "衛福部 2024 年調查：65 歲以上長者失智症盛行率約 7.99%。偶爾忘記但事後想得起來，和完全忘記做過的事，是不一樣的。",
+  "date": "2026-12-15",
+  "type": "照顧小知識",
+  "img": "img/dementia-vs-aging.png"
+ },
+ {
   "slug": "app-pharmacy",
   "file": "app-pharmacy.html",
   "title": "找附近藥局、記採買清單：照顧用品不再漏買",
