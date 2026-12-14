@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """PetPal 寵物日記「毛孩照護筆記」：把一篇文章（JSON）轉成網頁，並更新文章列表、RSS 與分享預覽圖。
 
-每日排程（Claude 例行工作）先寫好一篇文章 JSON，再執行：
-  python3 scripts/build-petpal-articles.py --add 文章.json [--date YYYY-MM-DD]
-全部重建（改版型時）：
-  python3 scripts/build-petpal-articles.py --rebuild
+佇列流程（目前使用）：
+  - Claude 每週把寫好的文章 JSON 放進 petpal/articles/_queue/NNNN-代稱.json（4 位數編號，依發佈順序），維持約 10 篇。
+  - GitHub Actions（.github/workflows/petpal-articles.yml）每天台灣時間 19:47 執行 --publish，取編號最小的一篇發佈，
+    網頁上線後用 fb 欄位的文字分享到 Facebook 粉專（需要 repo secret PETPAL_FB_PAGE_TOKEN）。
+  檢查佇列格式：python3 scripts/build-petpal-articles.py --check-queue
+  手動加一篇：  python3 scripts/build-petpal-articles.py --add 文章.json [--date YYYY-MM-DD]
+  全部重建：    python3 scripts/build-petpal-articles.py --rebuild
 
 文章 JSON 欄位：
   slug      英文小寫與連字號，例如 "chocolate-holidays"
@@ -15,6 +18,7 @@
   shot      選填：App 畫面 today／health／meds／sos／toxic／expense，會插在 <!--shot--> 位置（沒有標記就放在第一段之後）
   body      內文 HTML，只能用 p h2 h3 ul ol li strong em br a figure figcaption img div table tr th td blockquote
   sources   照護知識必填：[{"name": "來源名稱", "url": "https://…"}]
+  fb        佇列文章必填：Facebook 貼文全文（150–350 字），文章網址的位置寫 {url}
 
 輸出（petpal/articles/）：{日期}-{slug}.html、img/{日期}-{slug}.png、_src/{日期}-{slug}.json、index.html、posts.json、feed.xml
 """
@@ -91,6 +95,8 @@ def validate(a):
         src = a.get('sources') or []
         if not src or any(not s.get('name') or not re.match(r'^https://', s.get('url', '')) for s in src):
             err.append('照護知識必須附 sources（名稱與 https 網址）')
+    if 'fb' in a and (not isinstance(a['fb'], str) or '{url}' not in a['fb'] or not (100 <= len(a['fb']) <= 450)):
+        err.append('fb 要是 100～450 字的文字，並包含 {url}')
     c = Check(); c.feed(a['body']); c.close(); err += c.errors
     return err
 
@@ -252,32 +258,81 @@ def build_one(a, day):
     return name, url
 
 
+QUEUE = os.path.join(ROOT, '_queue')
+
+
+def queue_files():
+    return sorted(f for f in os.listdir(QUEUE) if re.match(r'^\d{4}-[a-z0-9-]+\.json$', f)) if os.path.isdir(QUEUE) else []
+
+
+def check_queue(posts):
+    used = {p['slug'] for p in posts}
+    bad = 0
+    for f in queue_files():
+        try:
+            a = json.load(open(os.path.join(QUEUE, f), encoding='utf-8'))
+        except Exception as e:  # noqa: BLE001
+            print(f'{f}：不是合法 JSON（{e}）'); bad += 1; continue
+        errs = validate(a)
+        if 'fb' not in a:
+            errs.append('缺少 fb')
+        if a.get('slug') in used:
+            errs.append(f'slug {a.get("slug")} 重複')
+        used.add(a.get('slug'))
+        print(f'{f}：' + ('OK　' + a['type'] + '｜' + a['title'] if not errs else '有誤 ' + '；'.join(errs)))
+        bad += bool(errs)
+    print(f'佇列共 {len(queue_files())} 篇，有誤 {bad} 篇')
+    return bad
+
+
+def add(a, day, posts):
+    name, url = build_one(a, day)
+    posts.append({'slug': a['slug'], 'file': f'{name}.html', 'title': a['title'], 'desc': a['desc'], 'date': day,
+                  'type': a['type'], 'img': f'img/{name}.png'})
+    rebuild_lists(posts)
+    return url
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--add', help='文章 JSON 檔')
     ap.add_argument('--date', help='發佈日期（預設今天，台灣時間）')
     ap.add_argument('--rebuild', action='store_true')
+    ap.add_argument('--publish', action='store_true', help='從 _queue 發佈一篇；輸出 JSON {url, fb}')
+    ap.add_argument('--check-queue', action='store_true')
     o = ap.parse_args()
     posts = load_posts()
+    day = o.date or datetime.now(TPE).date().isoformat()
+    if o.check_queue:
+        sys.exit(1 if check_queue(posts) else 0)
     if o.rebuild:
         for p in posts:
             a = json.load(open(os.path.join(ROOT, '_src', p['file'].replace('.html', '.json')), encoding='utf-8'))
             build_one(a, p['date'])
         rebuild_lists(posts); print('已重建', len(posts), '篇'); return
+    if o.publish:
+        if any(p['date'] == day for p in posts):
+            print(f'{day} 已有文章，略過', file=sys.stderr); return
+        for f in queue_files():
+            path = os.path.join(QUEUE, f)
+            a = json.load(open(path, encoding='utf-8'))
+            errs = validate(a) + ([f'slug {a.get("slug")} 已用過'] if any(p['slug'] == a.get('slug') for p in posts) else [])
+            if errs:
+                print(f'{f} 有誤，略過：' + '；'.join(errs), file=sys.stderr); continue
+            url = add(a, day, posts)
+            os.remove(path)
+            print(json.dumps({'url': url, 'title': a['title'], 'fb': a.get('fb', '').replace('{url}', url)}, ensure_ascii=False))
+            return
+        print('佇列沒有可發佈的文章', file=sys.stderr); return
     if not o.add:
-        ap.error('請指定 --add 或 --rebuild')
+        ap.error('請指定 --add、--publish、--check-queue 或 --rebuild')
     a = json.load(open(o.add, encoding='utf-8'))
     errs = validate(a)
     if errs:
         print('文章格式有誤：\n- ' + '\n- '.join(errs), file=sys.stderr); sys.exit(2)
-    day = o.date or datetime.now(TPE).date().isoformat()
     if any(p['slug'] == a['slug'] for p in posts):
         print(f'slug {a["slug"]} 已用過，請換一個', file=sys.stderr); sys.exit(2)
-    name, url = build_one(a, day)
-    posts.append({'slug': a['slug'], 'file': f'{name}.html', 'title': a['title'], 'desc': a['desc'], 'date': day,
-                  'type': a['type'], 'img': f'img/{name}.png'})
-    rebuild_lists(posts)
-    print(url)
+    print(add(a, day, posts))
 
 
 if __name__ == '__main__':

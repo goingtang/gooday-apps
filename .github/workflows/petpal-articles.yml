@@ -1,0 +1,79 @@
+# PetPal「毛孩照護筆記」：每天台灣時間 19:47 從 petpal/articles/_queue/ 發佈一篇圖文文章，
+# 網頁上線後把文章分享到 Facebook 粉專（需要 repo secret PETPAL_FB_PAGE_TOKEN；沒有就只發網站）。
+# 佇列由 Claude 每週補充，佇列空了就略過，不會發空白文章。
+name: PetPal articles
+
+on:
+  schedule:
+    - cron: '47 11 * * *'   # 台灣時間每天 19:47
+  workflow_dispatch:
+    inputs:
+      skip_fb:
+        description: '只發網站、不分享到 Facebook（yes／no）'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: petpal-articles
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow and CJK fonts
+        run: |
+          pip install -q pillow
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+      - name: Publish one article from the queue
+        id: pub
+        run: |
+          python3 scripts/build-petpal-articles.py --publish > "$RUNNER_TEMP/pub.json"
+          cat "$RUNNER_TEMP/pub.json"
+          if [ -s "$RUNNER_TEMP/pub.json" ]; then echo "published=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Commit and push
+        if: steps.pub.outputs.published == 'yes'
+        run: |
+          git add -A petpal/articles
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "PetPal 照護筆記自動發佈 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Share to the Facebook Page
+        if: steps.pub.outputs.published == 'yes' && inputs.skip_fb != 'yes'
+        env:
+          FB_TOKEN: ${{ secrets.PETPAL_FB_PAGE_TOKEN }}
+        run: |
+          if [ -z "$FB_TOKEN" ]; then echo "::warning::沒有設定 PETPAL_FB_PAGE_TOKEN，略過 Facebook 分享"; exit 0; fi
+          python3 - "$RUNNER_TEMP/pub.json" <<'PY'
+          import json, os, sys, time, urllib.parse, urllib.request
+          d = json.load(open(sys.argv[1], encoding='utf-8'))
+          url, msg = d['url'], d.get('fb') or ''
+          for i in range(40):  # 等 GitHub Pages 上線，最多 10 分鐘
+              try:
+                  if urllib.request.urlopen(url, timeout=20).status == 200:
+                      break
+              except Exception:
+                  pass
+              time.sleep(15)
+          else:
+              print('::error::文章網頁 10 分鐘內沒有上線，未分享到 Facebook'); sys.exit(1)
+          if not msg:
+              print('::warning::這篇沒有 fb 文字，略過分享'); sys.exit(0)
+          body = urllib.parse.urlencode({'message': msg, 'link': url, 'access_token': os.environ['FB_TOKEN']}).encode()
+          req = urllib.request.Request('https://graph.facebook.com/v21.0/1530660203455347/feed', data=body)
+          try:
+              print('Facebook 貼文：', json.loads(urllib.request.urlopen(req, timeout=60).read())['id'])
+          except urllib.error.HTTPError as e:
+              print('::error::Facebook 分享失敗：' + e.read().decode('utf-8', 'replace')[:500]); sys.exit(1)
+          PY
