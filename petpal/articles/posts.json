@@ -1,5 +1,14 @@
 [
  {
+  "slug": "emergency-help-setup",
+  "file": "2026-12-14-emergency-help-setup.html",
+  "title": "趁現在設定好：PetPal「緊急求助」讓你半夜不慌張",
+  "desc": "毛孩半夜突然不舒服，最怕手忙腳亂找不到電話。介紹 PetPal「緊急求助」：一鍵撥打主治醫院與夜間急診、整理好給醫院的基本資料、常見急救步驟與 CPR 節拍。",
+  "date": "2026-12-14",
+  "type": "功能介紹",
+  "img": "img/2026-12-14-emergency-help-setup.png"
+ },
+ {
   "slug": "expense-tracker-year-end",
   "file": "2026-12-11-expense-tracker-year-end.html",
   "title": "年底算一算：用「花費記帳」看懂毛孩一年花了多少",
