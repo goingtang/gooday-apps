@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-caregiver-handover",
+  "file": "case-caregiver-handover.html",
+  "title": "請了看護之後，家人和看護怎麼交接",
+  "desc": "把看護加進成員，每天的照顧事項用任務分工列清楚，狀況寫進照護日誌，家人看過按「收到」。",
+  "date": "2026-12-16",
+  "type": "使用情境",
+  "img": "img/case-caregiver-handover.png"
+ },
+ {
   "slug": "dementia-vs-aging",
   "file": "dementia-vs-aging.html",
   "title": "爸媽常忘東忘西，是老化還是失智？先認識兩者的差別",
