@@ -1,5 +1,14 @@
 [
  {
+  "slug": "freelancer-irregular-income",
+  "file": "freelancer-irregular-income.html",
+  "title": "接案的小安：收入不固定，怎麼先存再花",
+  "desc": "自由工作者小安每個月收入落差很大。她用保守的月收入設定分配上限，收入好的月份再手動多存，讓稅金和保費不受淡季影響。",
+  "date": "2026-12-17",
+  "type": "情境示範",
+  "img": "img/freelancer-irregular-income.png"
+ },
+ {
   "slug": "why-we-forget-free-trials",
   "file": "why-we-forget-free-trials.html",
   "title": "免費試用為什麼容易忘記取消？三個原因與一個對策",
