@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-health-trend",
+  "file": "app-health-trend.html",
+  "title": "回診時把血壓血糖紀錄給醫師看：健康趨勢與匯出",
+  "desc": "最近 7 次收縮壓走勢一眼看懂，一鍵把最近 30 天的量測整理成文字傳給醫師。（完整版功能）",
+  "date": "2026-12-17",
+  "type": "App 技巧",
+  "img": "img/app-health-trend.png"
+ },
+ {
   "slug": "case-caregiver-handover",
   "file": "case-caregiver-handover.html",
   "title": "請了看護之後，家人和看護怎麼交接",
