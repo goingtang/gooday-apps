@@ -1,5 +1,14 @@
 [
  {
+  "slug": "fraud-165",
+  "file": "fraud-165.html",
+  "title": "長輩接到「檢警來電」？先掛掉，撥 165 查證",
+  "desc": "警政署 165 全民防騙網提醒：接到來電要核對身分，就是詐騙。和爸媽約好「先掛電話、再問家人」。",
+  "date": "2026-12-18",
+  "type": "照顧小知識",
+  "img": "img/fraud-165.png"
+ },
+ {
   "slug": "app-health-trend",
   "file": "app-health-trend.html",
   "title": "回診時把血壓血糖紀錄給醫師看：健康趨勢與匯出",
