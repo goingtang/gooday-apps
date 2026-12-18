@@ -1,5 +1,14 @@
 [
  {
+  "slug": "spend-withdraw-archive",
+  "file": "spend-withdraw-archive.html",
+  "title": "存錢桶的錢要用了：支出、提領與結案封存",
+  "desc": "目標到期、錢要花掉的時候該按哪裡？「已支出」和「提領回可用」的差別、部分支出後要注意什麼，以及結案封存。",
+  "date": "2026-12-18",
+  "type": "功能教學",
+  "img": "img/spend-withdraw-archive.png"
+ },
+ {
   "slug": "freelancer-irregular-income",
   "file": "freelancer-irregular-income.html",
   "title": "接案的小安：收入不固定，怎麼先存再花",
