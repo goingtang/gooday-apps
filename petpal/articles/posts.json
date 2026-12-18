@@ -1,5 +1,14 @@
 [
  {
+  "slug": "vaccine-reminders",
+  "file": "2026-12-19-vaccine-reminders.html",
+  "title": "疫苗、驅蟲、回診：讓 PetPal 幫你記住下一次",
+  "desc": "疫苗、驅蟲和回診的日期最容易忘。介紹 PetPal 的健康提醒：完成後自動排好下一次、可加到手機行事曆，寄宿或美容時還能出示一頁式疫苗紀錄證明 PDF。",
+  "date": "2026-12-19",
+  "type": "功能介紹",
+  "img": "img/2026-12-19-vaccine-reminders.png"
+ },
+ {
   "slug": "raw-bread-dough",
   "file": "2026-12-18-raw-bread-dough.html",
   "title": "在家做麵包要注意：生麵團對毛孩為什麼危險？",
