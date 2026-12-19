@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-holiday-shifts",
+  "file": "case-holiday-shifts.html",
+  "title": "連假返鄉，兄弟姊妹輪流陪爸媽",
+  "desc": "連假前把陪伴時段排進行事曆，誰哪幾天在家一目了然；平常照顧最多的人，也能趁連假休息。",
+  "date": "2026-12-19",
+  "type": "使用情境",
+  "img": "img/case-holiday-shifts.png"
+ },
+ {
   "slug": "fraud-165",
   "file": "fraud-165.html",
   "title": "長輩接到「檢警來電」？先掛掉，撥 165 查證",
