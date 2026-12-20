@@ -1,5 +1,14 @@
 [
  {
+  "slug": "couple-two-accounts",
+  "file": "couple-two-accounts.html",
+  "title": "新婚的阿凱與小雯：兩個帳戶，各自的桶",
+  "desc": "結婚後多了一個共同帳戶。阿凱在 BucketGuard 裡把薪轉戶和共同帳戶分開記，每個存錢桶指定放在哪個帳戶，不再搞混哪筆錢是誰的。",
+  "date": "2026-12-20",
+  "type": "情境示範",
+  "img": "img/couple-two-accounts.png"
+ },
+ {
   "slug": "taiwan-big-bills-calendar",
   "file": "taiwan-big-bills-calendar.html",
   "title": "一年有哪些固定會來的大帳單？台灣常見稅費月曆",
