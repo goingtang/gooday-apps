@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-settings-font",
+  "file": "app-settings-font.html",
+  "title": "字太小看不清楚？調整字體大小、深色模式與「我是誰」",
+  "desc": "四段字體大小、淺色或深色模式，以及一支手機輪流用時切換「我是誰」，讓長輩和家人都用得順手。",
+  "date": "2026-12-20",
+  "type": "App 技巧",
+  "img": "img/app-settings-font.png"
+ },
+ {
   "slug": "case-holiday-shifts",
   "file": "case-holiday-shifts.html",
   "title": "連假返鄉，兄弟姊妹輪流陪爸媽",
