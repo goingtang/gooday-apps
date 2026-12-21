@@ -1,11 +1,15 @@
-# PetPal「毛孩照護筆記」：每天台灣時間 19:47 從 petpal/articles/_queue/ 發佈一篇圖文文章，
+# PetPal「毛孩照護筆記」：每天從 petpal/articles/_queue/ 發佈一篇圖文文章，
 # 網頁上線後把文章分享到 Facebook 粉專（需要 repo secret PETPAL_FB_PAGE_TOKEN；沒有就只發網站）。
 # 佇列由 Claude 每週補充，佇列空了就略過，不會發空白文章。
 name: PetPal articles
 
 on:
   schedule:
-    - cron: '47 11 * * *'   # 台灣時間每天 19:47
+    # GitHub 排程常延遲數小時，所以一天排三次（台灣時間 09:17、13:17、17:17）；
+    # 同一天已有文章就略過，台灣時間 8 點前與 23 點後也略過，避免半夜發文。
+    - cron: '17 1 * * *'
+    - cron: '17 5 * * *'
+    - cron: '17 9 * * *'
   workflow_dispatch:
     inputs:
       skip_fb:
@@ -38,6 +42,10 @@ jobs:
       - name: Publish one article from the queue
         id: pub
         run: |
+          H=$(TZ=Asia/Taipei date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$H" -lt 8 ] || [ "$H" -ge 23 ]; }; then
+            echo "台灣時間 ${H} 點，不在發文時段，略過"; exit 0
+          fi
           python3 scripts/build-petpal-articles.py --publish > "$RUNNER_TEMP/pub.json"
           cat "$RUNNER_TEMP/pub.json"
           if [ -s "$RUNNER_TEMP/pub.json" ]; then echo "published=yes" >> "$GITHUB_OUTPUT"; fi
