@@ -1,5 +1,14 @@
 [
  {
+  "slug": "insights-charts-guide",
+  "file": "insights-charts-guide.html",
+  "title": "省錢戰績怎麼看：五種圖表各代表什麼",
+  "desc": "「省錢戰績」分頁上的數字與圖表說明：累計戰績、里程碑、每月比較、累計走勢、組成、活躍度與排行，以及年度回顧。",
+  "date": "2026-12-21",
+  "type": "功能教學",
+  "img": "img/insights-charts-guide.png"
+ },
+ {
   "slug": "couple-two-accounts",
   "file": "couple-two-accounts.html",
   "title": "新婚的阿凱與小雯：兩個帳戶，各自的桶",
