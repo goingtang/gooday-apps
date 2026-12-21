@@ -1,5 +1,14 @@
 [
  {
+  "slug": "ltc-services",
+  "file": "ltc-services.html",
+  "title": "長照服務有哪些？從撥打 1966 開始了解",
+  "desc": "衛福部長照專區列出的服務：照顧及專業服務、交通接送、輔具與居家無障礙、出院準備、失智照護、家庭照顧者支持等。",
+  "date": "2026-12-21",
+  "type": "照顧小知識",
+  "img": "img/ltc-services.png"
+ },
+ {
   "slug": "app-settings-font",
   "file": "app-settings-font.html",
   "title": "字太小看不清楚？調整字體大小、深色模式與「我是誰」",
