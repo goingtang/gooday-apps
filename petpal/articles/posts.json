@@ -1,5 +1,14 @@
 [
  {
+  "slug": "year-in-review",
+  "file": "2026-12-22-year-in-review.html",
+  "title": "把這一年留下來：日記、里程碑與年度回顧圖卡",
+  "desc": "年底了，翻翻這一年和毛孩的日常。介紹 PetPal 的日記與照片、去年的今天、自動整理的里程碑，以及可以分享的年度回顧圖卡和生日、週年紀念卡。",
+  "date": "2026-12-22",
+  "type": "功能介紹",
+  "img": "img/2026-12-22-year-in-review.png"
+ },
+ {
   "slug": "new-year-trip-qr-tag",
   "file": "2026-12-21-new-year-trip-qr-tag.html",
   "title": "帶狗回老家過年前，先做一張走失 QR 吊牌",
