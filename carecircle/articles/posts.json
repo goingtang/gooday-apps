@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-log-share",
+  "file": "app-log-share.html",
+  "title": "照護日誌的 3 個小技巧：自訂分類、分享對象、按「收到」",
+  "desc": "自訂分類讓紀錄好找；可以分享給全家或只給一位手足；看過的人按「收到」，誰還沒看一目了然。",
+  "date": "2026-12-23",
+  "type": "App 技巧",
+  "img": "img/app-log-share.png"
+ },
+ {
   "slug": "case-family-fund",
   "file": "case-family-fund.html",
   "title": "每月匯一筆「孝親公基金」，誰付錢不再算不清",
