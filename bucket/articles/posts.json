@@ -1,5 +1,14 @@
 [
  {
+  "slug": "phone-upgrade-fund",
+  "file": "phone-upgrade-fund.html",
+  "title": "兩年換一次手機：阿翔的換機基金",
+  "desc": "阿翔每兩年換一次手機，以前都是分期付款。這次他提前 24 個月開始存，每月 1,750 元，換機當天直接付清。",
+  "date": "2026-12-23",
+  "type": "情境示範",
+  "img": "img/phone-upgrade-fund.png"
+ },
+ {
   "slug": "three-questions-before-cancel",
   "file": "three-questions-before-cancel.html",
   "title": "這個訂閱該不該留？先問自己三個問題",
