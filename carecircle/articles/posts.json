@@ -1,5 +1,14 @@
 [
  {
+  "slug": "bp-lifestyle-who",
+  "file": "bp-lifestyle-who.html",
+  "title": "世界衛生組織建議：這些生活習慣有助於控制血壓",
+  "desc": "多吃蔬果、少坐多動、每週至少 150 分鐘中等強度活動、少吃太鹹的食物、按醫囑用藥與回診。",
+  "date": "2026-12-24",
+  "type": "照顧小知識",
+  "img": "img/bp-lifestyle-who.png"
+ },
+ {
   "slug": "app-log-share",
   "file": "app-log-share.html",
   "title": "照護日誌的 3 個小技巧：自訂分類、分享對象、按「收到」",
