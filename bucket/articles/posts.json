@@ -1,5 +1,14 @@
 [
  {
+  "slug": "encrypted-backup-new-phone",
+  "file": "encrypted-backup-new-phone.html",
+  "title": "資料只存在手機，換手機怎麼辦？加密備份教學",
+  "desc": "BucketGuard 沒有雲端同步，資料要靠備份檔搬家。這篇說明如何匯出加密備份、在新手機還原，以及密碼要注意的事。",
+  "date": "2026-12-24",
+  "type": "功能教學",
+  "img": "img/encrypted-backup-new-phone.png"
+ },
+ {
   "slug": "phone-upgrade-fund",
   "file": "phone-upgrade-fund.html",
   "title": "兩年換一次手機：阿翔的換機基金",
