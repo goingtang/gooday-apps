@@ -1,5 +1,14 @@
 [
  {
+  "slug": "health-report-vet-visit",
+  "file": "2026-12-25-health-report-vet-visit.html",
+  "title": "看診不再「好像…大概…」：用健康報告 PDF 跟醫生說清楚",
+  "desc": "醫生問最近吃得好不好、體重有沒有變、上次吃什麼藥，常常答不出來。介紹 PetPal 的體重紀錄、健康與看診紀錄，以及可以直接給醫生看的健康報告 PDF。",
+  "date": "2026-12-25",
+  "type": "功能介紹",
+  "img": "img/2026-12-25-health-report-vet-visit.png"
+ },
+ {
   "slug": "christmas-decor-plants",
   "file": "2026-12-24-christmas-decor-plants.html",
   "title": "聖誕佈置小心這些：電線、亮片、雪花球與節慶植物",
