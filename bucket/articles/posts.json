@@ -1,5 +1,14 @@
 [
  {
+  "slug": "budget-vs-buckets",
+  "file": "budget-vs-buckets.html",
+  "title": "記帳、預算、分桶：三種方法各自在回答什麼問題",
+  "desc": "記帳看的是過去，預算管的是這個月，分桶準備的是未來。三者不衝突，但如果只能選一個開始，分桶最不費力。",
+  "date": "2026-12-25",
+  "type": "理財觀念",
+  "img": "img/budget-vs-buckets.png"
+ },
+ {
   "slug": "encrypted-backup-new-phone",
   "file": "encrypted-backup-new-phone.html",
   "title": "資料只存在手機，換手機怎麼辦？加密備份教學",
