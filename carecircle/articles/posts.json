@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-chat-transfer",
+  "file": "app-chat-transfer.html",
+  "title": "家人聊天：照顧的事集中講，帳目一鍵「傳到聊天」",
+  "desc": "照顧相關的對話集中在 App 裡，不被其他訊息洗掉；誰該轉給誰可以一鍵傳到聊天。",
+  "date": "2026-12-26",
+  "type": "App 技巧",
+  "img": "img/app-chat-transfer.png"
+ },
+ {
   "slug": "case-elder-couple",
   "file": "case-elder-couple.html",
   "title": "媽媽一個人照顧爸爸：子女在外地，可以怎麼分擔",
