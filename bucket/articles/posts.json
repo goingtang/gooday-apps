@@ -1,5 +1,14 @@
 [
  {
+  "slug": "annual-plan-bucket",
+  "file": "annual-plan-bucket.html",
+  "title": "把月繳改成年繳之前，小涵先建了一個桶",
+  "desc": "小涵想把常用的服務從月繳改成年繳，但一次付一整年讓她卻步。她先用存錢桶每月存 250 元，一年後用存好的錢付年費。",
+  "date": "2026-12-26",
+  "type": "情境示範",
+  "img": "img/annual-plan-bucket.png"
+ },
+ {
   "slug": "budget-vs-buckets",
   "file": "budget-vs-buckets.html",
   "title": "記帳、預算、分桶：三種方法各自在回答什麼問題",
