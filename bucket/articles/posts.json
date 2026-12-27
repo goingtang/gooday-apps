@@ -1,5 +1,14 @@
 [
  {
+  "slug": "privacy-lock-dark-mode-text-size",
+  "file": "privacy-lock-dark-mode-text-size.html",
+  "title": "隱私鎖、深色模式、文字大小：三個顯示與安全設定",
+  "desc": "不想讓旁人看到存款金額，可以開隱私鎖。另外還有深淺色主題與四種文字大小。這篇說明設定位置與運作方式。",
+  "date": "2026-12-27",
+  "type": "功能教學",
+  "img": "img/privacy-lock-dark-mode-text-size.png"
+ },
+ {
   "slug": "annual-plan-bucket",
   "file": "annual-plan-bucket.html",
   "title": "把月繳改成年繳之前，小涵先建了一個桶",
