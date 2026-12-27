@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-start-fresh",
+  "file": "app-start-fresh.html",
+  "title": "第一次用孝親合作：看完範例，再從空白開始",
+  "desc": "第一次打開會看到範例資料，先逛一圈了解每個功能；準備好了就「清除全部，從空白開始」，設定家人和長輩稱呼。",
+  "date": "2026-12-27",
+  "type": "App 技巧",
+  "img": "img/app-start-fresh.png"
+ },
+ {
   "slug": "app-chat-transfer",
   "file": "app-chat-transfer.html",
   "title": "家人聊天：照顧的事集中講，帳目一鍵「傳到聊天」",
