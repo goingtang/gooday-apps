@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-hospital-rota",
+  "file": "case-hospital-rota.html",
+  "title": "爸爸住院一週，三兄妹怎麼輪流陪病",
+  "desc": "住院期間把白天、晚上的陪病時段排進行事曆，醫師查房說的重點記在日誌，費用記進帳本。",
+  "date": "2026-12-29",
+  "type": "使用情境",
+  "img": "img/case-hospital-rota.png"
+ },
+ {
   "slug": "dementia-risk-who",
   "file": "dementia-risk-who.html",
   "title": "世界衛生組織：降低失智風險，可以從這些生活習慣做起",
