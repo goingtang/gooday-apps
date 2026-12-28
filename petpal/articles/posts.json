@@ -1,5 +1,14 @@
 [
  {
+  "slug": "family-sync",
+  "file": "2026-12-28-family-sync.html",
+  "title": "全家各用各的手機，也能一起記：PetPal「家人同步」",
+  "desc": "爸媽、兄弟姊妹都會照顧毛孩，紀錄卻散在不同人的手機裡。介紹 PetPal「家人同步」：不用註冊帳號，用加密的同步包互傳，匯入時合併、不會覆蓋自己的資料。",
+  "date": "2026-12-28",
+  "type": "功能介紹",
+  "img": "img/2026-12-28-family-sync.png"
+ },
+ {
   "slug": "first-cat-setup",
   "file": "2026-12-27-first-cat-setup.html",
   "title": "第一次養貓：小安用 PetPal 打好照顧的基礎",
