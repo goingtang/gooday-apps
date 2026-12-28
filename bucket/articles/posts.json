@@ -1,5 +1,14 @@
 [
  {
+  "slug": "quarterly-subscription-review",
+  "file": "quarterly-subscription-review.html",
+  "title": "每季花 15 分鐘盤點一次訂閱",
+  "desc": "訂閱不會一次變多，而是一筆一筆慢慢加上去。每季固定花 15 分鐘檢查一次，比每天擔心有效。",
+  "date": "2026-12-28",
+  "type": "理財觀念",
+  "img": "img/quarterly-subscription-review.png"
+ },
+ {
   "slug": "privacy-lock-dark-mode-text-size",
   "file": "privacy-lock-dark-mode-text-size.html",
   "title": "隱私鎖、深色模式、文字大小：三個顯示與安全設定",
