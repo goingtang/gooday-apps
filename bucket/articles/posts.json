@@ -1,5 +1,14 @@
 [
  {
+  "slug": "notification-checklist",
+  "file": "notification-checklist.html",
+  "title": "提醒沒有跳出來？通知設定檢查清單",
+  "desc": "試用到期或發薪日的提醒沒收到，通常是手機的通知設定造成的。照這份清單由上往下檢查，大多可以找到原因。",
+  "date": "2026-12-30",
+  "type": "功能教學",
+  "img": "img/notification-checklist.png"
+ },
+ {
   "slug": "year-end-bonus-day",
   "file": "year-end-bonus-day.html",
   "title": "年終獎金入帳那天，佩珊先做了這三件事",
