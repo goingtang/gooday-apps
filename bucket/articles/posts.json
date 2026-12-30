@@ -1,5 +1,14 @@
 [
  {
+  "slug": "ads-and-remove-ads",
+  "file": "ads-and-remove-ads.html",
+  "title": "BucketGuard 怎麼收費？廣告位置與「去除廣告」說明",
+  "desc": "BucketGuard 所有功能都可以直接使用。部分分頁底部有一則橫幅廣告，可在 App 內一次買斷去除。這篇說明廣告出現在哪裡、不會出現在哪裡。",
+  "date": "2026-12-31",
+  "type": "功能教學",
+  "img": "img/ads-and-remove-ads.png"
+ },
+ {
   "slug": "notification-checklist",
   "file": "notification-checklist.html",
   "title": "提醒沒有跳出來？通知設定檢查清單",
