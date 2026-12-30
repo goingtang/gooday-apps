@@ -1,5 +1,14 @@
 [
  {
+  "slug": "app-reminders",
+  "file": "app-reminders.html",
+  "title": "值班與任務提醒：輪到你的事，手機會提醒",
+  "desc": "值班前一天晚上 8 點提醒，指派給你的任務到時間也會提醒。提醒在手機本機排定，不經過網路。",
+  "date": "2026-12-30",
+  "type": "App 技巧",
+  "img": "img/app-reminders.png"
+ },
+ {
   "slug": "case-hospital-rota",
   "file": "case-hospital-rota.html",
   "title": "爸爸住院一週，三兄妹怎麼輪流陪病",
