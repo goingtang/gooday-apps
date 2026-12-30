@@ -1,0 +1,22 @@
+{
+ "slug": "app-record-vitals",
+ "type": "App 技巧",
+ "title": "記一筆血壓血糖，全家都知道：「更新量測」怎麼用",
+ "desc": "在今日頁按「更新量測」，填收縮壓、舒張壓、血糖，儲存後會自動寫一則「生理量測」日誌。",
+ "og_lines": [
+  "今日頁按「更新量測」",
+  "自動寫進照護日誌"
+ ],
+ "shot": "01-today.jpg",
+ "body": "<p>量完血壓血糖，記下來才有用。孝親合作把量測放在最常打開的「今日」頁。</p>\n<h2>三個步驟</h2>\n<ol><li>在「今日」最上方的健康卡片按「<strong>更新量測</strong>」（第一次是「新增第一筆量測」）。</li><li>填「收縮壓」「舒張壓」「血糖」三個數值。</li><li>按「<strong>儲存量測</strong>」。</li></ol><figure><img src=\"img/app/01-today.jpg\" alt=\"今日：最新的血壓、血糖與參考值\" loading=\"lazy\"><figcaption>今日：最新的血壓、血糖與參考值</figcaption></figure>\n<h2>儲存後會發生什麼</h2>\n<ul><li>卡片會顯示最新的數值，以及是誰、什麼時候量的。</li><li>App 會自動在「照護日誌」寫一則「生理量測」，家人看到可以按「收到」。</li><li>收縮壓 ≥ 140 或舒張壓 ≥ 90 mmHg、空腹血糖 ≥ 126 mg/dL 時，會標示「高於參考值」，卡片轉為提醒顏色。</li></ul>\n<h2>參考值從哪來</h2>\n<p>點卡片下方的「數值參考來源（WHO、ADA）」，可以看到參考值的出處：世界衛生組織的高血壓定義、美國糖尿病學會的糖尿病診斷標準。這只是提醒，不是診斷；每位長輩的目標，請依醫師指示。</p>\n<p class=\"note\">想看最近幾次的變化、匯出給醫師，可以用完整版的「健康趨勢」（一次購買 NT$150）。目前資料存在一支手機上，家人雲端同步正在開發中。</p>",
+ "sources": [
+  [
+   "世界衛生組織：高血壓（Hypertension）",
+   "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  ],
+  [
+   "美國糖尿病學會：糖尿病診斷（Diagnosis）",
+   "https://diabetes.org/about-diabetes/diagnosis"
+  ]
+ ]
+}
