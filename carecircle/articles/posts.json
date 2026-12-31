@@ -1,5 +1,14 @@
 [
  {
+  "slug": "caregiver-wellbeing",
+  "file": "caregiver-wellbeing.html",
+  "title": "照顧者也需要被照顧：WHO 的數字與 1966 的支持",
+  "desc": "WHO 指出，失智照顧的非正式照顧者平均每天投入約 5 小時。照顧者的身心狀況，也值得全家一起關心。",
+  "date": "2026-12-31",
+  "type": "照顧小知識",
+  "img": "img/caregiver-wellbeing.png"
+ },
+ {
   "slug": "app-reminders",
   "file": "app-reminders.html",
   "title": "值班與任務提醒：輪到你的事，手機會提醒",
