@@ -1,5 +1,14 @@
 [
  {
+  "slug": "case-year-end-ledger",
+  "file": "case-year-end-ledger.html",
+  "title": "年底了，三姊弟一起回顧這一年的照顧帳",
+  "desc": "用每月對帳單整理一年的照顧費用：哪類花最多、誰付了多少，明年的預算怎麼抓。（對帳單為完整版功能）",
+  "date": "2027-01-01",
+  "type": "使用情境",
+  "img": "img/case-year-end-ledger.png"
+ },
+ {
   "slug": "caregiver-wellbeing",
   "file": "caregiver-wellbeing.html",
   "title": "照顧者也需要被照顧：WHO 的數字與 1966 的支持",
