@@ -1,5 +1,14 @@
 [
  {
+  "slug": "new-year-backup",
+  "file": "2027-01-01-new-year-backup.html",
+  "title": "新年第一件事：幫毛孩的紀錄做一份加密備份",
+  "desc": "PetPal 的資料只存在你的手機。換手機、重新安裝或手機遺失前，最重要的就是備份。介紹 PetPal 的加密備份：怎麼匯出、存去哪裡、怎麼還原，以及要記住的一件事。",
+  "date": "2027-01-01",
+  "type": "功能介紹",
+  "img": "img/2027-01-01-new-year-backup.png"
+ },
+ {
   "slug": "party-guests-safety",
   "file": "2026-12-31-party-guests-safety.html",
   "title": "尾牙、聚餐在家辦：酒、剩菜、客人的藥都要收好",
