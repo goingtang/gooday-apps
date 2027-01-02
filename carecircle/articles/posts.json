@@ -1,5 +1,14 @@
 [
  {
+  "slug": "salt-who",
+  "file": "salt-who.html",
+  "title": "世界衛生組織：每天的鹽，最好不超過一茶匙",
+  "desc": "WHO 建議成人每天鈉攝取少於 2,000 毫克（約 5 公克鹽、大約一茶匙）；全球成人平均吃到建議量的兩倍以上。",
+  "date": "2027-01-02",
+  "type": "照顧小知識",
+  "img": "img/salt-who.png"
+ },
+ {
   "slug": "case-year-end-ledger",
   "file": "case-year-end-ledger.html",
   "title": "年底了，三姊弟一起回顧這一年的照顧帳",
